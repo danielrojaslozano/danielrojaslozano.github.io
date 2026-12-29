@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Daniel Rojas"
 title_separator          : "-"
 name                     : &name "Daniel Rojas"
-description              : &description "Ph.D. Candidate in Political Science"
+description              : &description "Data scientist working on experiments, pricing, and causal inference"
 url                      : https://danielrojaslozano.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "danielrojaslozano/danielrojaslozano.github.io"
@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : darolo_99
+  username               :
 facebook:
   username               :
   app_id                 :
@@ -84,8 +84,8 @@ analytics:
 author:
   name             : "Daniel Rojas"
   avatar           : "profile.png"
-  bio              : "Ph.D. Candidate at UBC"
-  location         : "Vancouver, BC"
+  bio              : "Director, Quantitative Research at Throughline Strategy"
+  location         : "Toronto, Canada"
   employer         :
   pubmed           :
   orcid            : "https://orcid.org/0000-0002-8902-1224"
@@ -106,13 +106,13 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : 
+  linkedin         : "daniel-rojas-248317169"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : "darolo_99"
+  twitter          :
   vine             :
   weibo            :
   xing             :
@@ -124,8 +124,20 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # Template pages this site does not use
+  - _pages/talks.html
+  - _pages/talkmap.html
+  - _pages/tag-archive.html
+  - _pages/terms.md
+  - PPGA504_Syllabus_w2022.pdf
+  - markdown_generator
+  - CHANGELOG.md
+  - CONTRIBUTING.md
+  - README.md
+  - Website.Rproj
+  - _pages/teaching.md
+  - files/pdf/teaching
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -178,15 +190,8 @@ kramdown:
 
 # Collections
 collections:
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  research:
-    output: true
-    permalink: /:collection/:path/
   talks:
-    output: true
-    permalink: /:collection/:path/
+    output: false
 
 
 # Defaults
@@ -255,7 +260,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Chicago # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/Toronto # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins
