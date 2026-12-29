@@ -8,8 +8,6 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in the Department of Political Science at the [University of British Columbia](https://politics.ubc.ca/graduate/). In Spring 2024, I was a Visiting Fellow in the Department of Government at [Dartmouth College](https://govt.dartmouth.edu/). My research interests lie in comparative politics and the political economy of development. I use observational and experimental empirical strategies to study inequality, redistribution, and immigration, primarily in Latin America. Some of the questions I address in my work include: How do business elites respond to social unrest? Under what conditions do wealthy individuals support redistribution? What limits migrants’ socioeconomic integration in host societies? What interventions can reduce the spread of online misinformation among migrants?
+I am a data scientist who uses experiments, pricing research, and causal inference to help people make decisions. I lead quantitative research at [Throughline Strategy](https://www.throughlinestrategy.com/) in Toronto, and I hold a Ph.D. in Political Science from the [University of British Columbia](https://politics.ubc.ca/).
 
-<!-- I am an affiliated researcher at the [Centro Latam Digital](https://centrolatam.digital/).-->
-
-
+I have applied these skills across very different industries. I have used randomized trials, online experiments, and choice models to evaluate a bank's program to improve customer service, to test digital strategies that reduce the spread of misinformation, and to help pharmaceutical companies understand what patients and physicians value in new treatments and clinical trials.

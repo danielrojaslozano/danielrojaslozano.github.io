@@ -1,9 +1,8 @@
 ---
 layout: archive
+title: "Research"
 permalink: /research/
 author_profile: true
-header:
-  og_image: "research/ecdf.png"
 ---
 
 {% include toc title="" %}
@@ -48,26 +47,30 @@ details > p {
 
 # Peer-Reviewed Publications
 
-**Protecting Irregular Migrants: Evidence from Colombia** (with Alfredo Trejo III, Margaret Peters, and Yang-Yang Zhou). *Migration Studies.* (2025).
+**A Mixed-Methods Approach to Understanding Barriers and Facilitators to Proactive Autoantibody Testing for Early-Stage Type 1 Diabetes among US Family Physicians and Pediatricians** (with Jay H. Shubrook, Shpetim Karandrea, Lauren Welch, Tom Bregartner, Marissa Mays-Verman, Eric Du, and Richard J. Spiegel). *Diabetes, Obesity, and CardioMetabolic CARE* (2026).
 <br />
-<a href="https://academic.oup.com/migration/article/13/4/mnaf046/8272979?guestAccessKey=2866d0ab-3f6f-4484-bea0-08f7fe9b82fe&utm_source=authortollfreelink&utm_campaign=migration&utm_medium=email" target="_blank">[Paper]</a>
+<a href="https://doi.org/10.2337/doc26-0089" target="_blank">[Paper]</a>
 
-**Misinformation among Migrants: Evidence from Mexico and Colombia** (with Antonella Bandiera). *Journal of Experimental Political Science.* (2025).
+**Protecting Irregular Migrants: Evidence from Colombia** (with Alfredo Trejo III, Margaret Peters, and Yang-Yang Zhou). *Migration Studies*, 13(4) (2025).
 <br />
-<a href="https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/misinformation-among-migrants-evidence-from-mexico-and-colombia/AAF0E82F25941042F3C00685FBF29750#article" target="_blank">[Paper]</a>
+<a href="https://academic.oup.com/migration/article/13/4/mnaf046/8272979?guestAccessKey=2866d0ab-3f6f-4484-bea0-08f7fe9b82fe" target="_blank">[Paper]</a>
+
+**Misinformation among Migrants: Evidence from Mexico and Colombia** (with Antonella Bandiera). *Journal of Experimental Political Science*, 13(3): 252-263 (2025).
+<br />
+<a href="https://doi.org/10.1017/XPS.2025.10015" target="_blank">[Paper]</a>
 <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/XTMW3N" target="_blank">[Replication]</a>
 
-**Government Ideology and Support for Redistribution among the Wealthy** (with Fabio Resmini). *Political Science Research and Methods* (2025).
+**Government Ideology and Support for Redistribution among the Wealthy** (with Fabio Resmini). *Political Science Research and Methods*, 14(3): 754-770 (2025).
 <br />
-<a href="https://www.cambridge.org/core/journals/political-science-research-and-methods/article/government-ideology-and-support-for-redistribution-among-the-wealthy/54B11F0DCF6B742F003FD3B3D32C8F52?utm_date=20250717&utm_id=1752738709&utm_campaign=Open%20Access,RAM&utm_source=twitter&utm_medium=social&utm_content" target="_blank">[Paper]</a>
+<a href="https://doi.org/10.1017/psrm.2025.10029" target="_blank">[Paper]</a>
 <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/0TMLTI" target="_blank">[Replication]</a>
 
-**When Pandemic Threat Does Not Stoke Xenophobia: Evidence from a Panel Survey around COVID-19** (with Yang-Yang Zhou and Margaret Peters). *Politics, Groups, and Identities*, *13*(3), 648–667 (2024).
+**When Pandemic Threat Does Not Stoke Xenophobia: Evidence from a Panel Survey around COVID-19** (with Yang-Yang Zhou and Margaret Peters). *Politics, Groups, and Identities*, 13(3): 648-667 (2024).
 <br />
-<a href="https://www.tandfonline.com/doi/full/10.1080/21565503.2024.2392240" target="_blank">[Paper]</a>
+<a href="https://doi.org/10.1080/21565503.2024.2392240" target="_blank">[Paper]</a>
 <a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YQ9DZJ" target="_blank">[Replication]</a>
 
-**A State-led Model of Financial Inclusion Through Mobile Services** (with Judith Mariscal). *Information Technologies & International Development*, 16: 20-31, (2020).
+**A State-led Model of Financial Inclusion Through Mobile Services** (with Judith Mariscal). *Information Technologies & International Development*, 16: 20-31 (2020).
 <br />
 <a href="https://itidjournal.org/index.php/itid/article/download/1748/1748-5558-1-PB.pdf" target="_blank">[Paper]</a>
 
@@ -76,7 +79,7 @@ details > p {
 <a href="https://rosa.uniroma1.it/rosa04/psl_quarterly_review/article/view/14250/pdf" target="_blank">[Paper]</a>
 
 
-# Under Review
+# Working Papers
 
 **How Do Business Elites Respond to Social Protests?** (draft available upon request)
 <br />
@@ -92,7 +95,7 @@ details > p {
 [Pre-Analysis Plan](https://osf.io/agd9b){: .btn--research}
 [Working Paper](https://osf.io/preprints/osf/2gvy8){: .btn--research}
 
-**When Does the Public Care About Immigration? The Political Salience of Venezuelan Immigration in Colombia** (with Natália Bueno and Daniel Masterson)
+**When Does the Public Care About Immigration? The Political Salience and Valence of Immigration in Colombia** (with Natália Bueno and Daniel Masterson)
 <br />
 <details><summary>Abstract</summary><p> What triggers public concern about immigration? Although substantial research has investigated public attitudes toward immigration, less work has been done on its political salience. This study utilizes survey experiments with Colombians to investigate the drivers of both valence and salience concerning Venezuelan immigration. Employing experimental vignettes, the study explores the effects of different styles of rhetorical framing, specifically contrasting moderate anti-immigration framing with strong anti-immigration rhetoric, on attitudes about the salience and valence of immigration. First, we find that rhetoric that leads to more negative (positive) views on immigration also heightens (lessens) its perceived importance, suggesting a previously unacknowledged challenge for mobilizing political support for immigration. Second, strong anti-immigration messaging, akin to the style of rhetoric used by many contemporary populists, is highly effective in influencing opinions. Alarmingly, this rhetoric has broad effectiveness, even among people who did not hold negative views of immigration at baseline.</p>
 </details> &nbsp; 
